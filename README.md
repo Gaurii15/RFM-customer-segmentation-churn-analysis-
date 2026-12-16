@@ -12,7 +12,7 @@ End-to-end customer analytics on 1M+ e-commerce transactions: SQL Server cleanin
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
-![Dashboard preview](images/05-business-overview-customer.png)
+![Dashboard preview](Images/S4_Customer_View.png)
 
 </div>
 
