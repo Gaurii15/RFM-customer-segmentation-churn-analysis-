@@ -140,11 +140,6 @@ WITH Deduped AS (
 SELECT ... INTO dbo.RetailCleaned FROM Deduped WHERE RowNum = 1;
 ```
 
-<p align="center">
-  <img src="images/01-ssms-import-validation.png" width="48%" alt="SSMS import and validation">
-  <img src="images/02-ssms-dedupe-cleaned.png" width="48%" alt="SSMS de-duplication and cleaned table">
-</p>
-
 ---
 
 ## 🐍 Step 2: RFM Segmentation in Python
@@ -180,10 +175,6 @@ rfm['IsChurned'] = rfm['Recency'] > 90
 
 The scores were merged back onto the transaction rows (with `InvoiceMonth` and `Revenue` columns) and exported to `EcommerceDashboardData.xlsx`, the Power BI data source.
 
-<p align="center">
-  <img src="images/03-python-load-data.png" width="48%" alt="Jupyter data load">
-  <img src="images/04-python-rfm-table.png" width="48%" alt="Jupyter RFM table">
-</p>
 
 ---
 
@@ -208,13 +199,13 @@ The scores were merged back onto the transaction rows (with `InvoiceMonth` and `
 
 | Customer view | Revenue view |
 |:---:|:---:|
-| ![Business Overview Customer](images/05-business-overview-customer.png) | ![Business Overview Revenue](images/06-business-overview-revenue.png) |
+| ![Business Overview Customer](Images/S4_Customer_View.png) | ![Business Overview Revenue](Images/S3_Revenue_view.png) |
 
 ### RFM Analysis
 
 | Segment view | Country view |
 |:---:|:---:|
-| ![RFM Segment](images/07-rfm-analysis-segment.png) | ![RFM Country](images/08-rfm-analysis-country.png) |
+| ![RFM Segment](Images/S2_RFM_SegmentView.png) | ![RFM Country](Images/S1_RFM_CountryView.png) |
 
 ---
 
@@ -339,8 +330,8 @@ rfm-customer-segmentation-churn-analysis/
 | **Project name** | IKEA Gifting: Customer Analytics & RFM Segmentation |
 | **Prepared by** | **Gauri Borse**, Data Analyst |
 | **Education** | B.Tech, Computer Engineering |
-| **GitHub** | [github.com/your-username](https://github.com/your-username) |
-| **LinkedIn** | [linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile) |
+| **GitHub** | [github.com/your-username](https://github.com/Gaurii15) |
+| **LinkedIn** | [linkedin.com/in/your-profile](https://www.linkedin.com/in/gauri-borse-data-analyst/) |
 
 If you found this project useful, consider giving it a ⭐
 
