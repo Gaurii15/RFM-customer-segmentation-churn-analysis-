@@ -306,8 +306,8 @@ rfm-customer-segmentation-churn-analysis/
 | **Project name** | IKEA Gifting: Customer Analytics & RFM Segmentation |
 | **Prepared by** | **Gauri Borse**, Data Analyst |
 | **Education** | B.Tech, Computer Engineering |
-| **GitHub** | [github.com/your-username](https://github.com/Gaurii15) |
-| **LinkedIn** | [linkedin.com/in/your-profile](https://www.linkedin.com/in/gauri-borse-data-analyst/) |
+| **GitHub** | [github.com/Gaurii15](https://github.com/Gaurii15) |
+| **LinkedIn** | [linkedin.com/in/gauri-borse-data-analyst](https://www.linkedin.com/in/gauri-borse-data-analyst/) |
 
 If you found this project useful, consider giving it a ⭐
 
