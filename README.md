@@ -34,7 +34,6 @@ End-to-end customer analytics on 1M+ e-commerce transactions: SQL Server cleanin
 - [Recommendations](#-recommendations-by-segment)
 - [Limitations](#-limitations)
 - [Repository Structure](#-repository-structure)
-- [How to Run](#-how-to-run)
 - [Future Improvements](#-future-improvements)
 - [Project Details](#-project-details)
 
@@ -83,8 +82,6 @@ This project builds that view end to end:
 | **Columns** | `Invoice`, `StockCode`, `Description`, `Quantity`, `InvoiceDate`, `Price`, `Customer_ID`, `Country` |
 
 > The source is a UK retailer, so original prices are in sterling. The dashboard shows a `$` symbol for presentation only. No currency conversion was applied.
-
-**Citation:** Chen, D. (2012). *Online Retail II* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D
 
 ---
 
@@ -281,14 +278,10 @@ rfm-customer-segmentation-churn-analysis/
 │   └── Project_Documentation.docx    # Full project write-up
 │
 ├── images/                           # Screenshots used in this README
-│   ├── 01-ssms-import-validation.png
-│   ├── 02-ssms-dedupe-cleaned.png
-│   ├── 03-python-load-data.png
-│   ├── 04-python-rfm-table.png
-│   ├── 05-business-overview-customer.png
-│   ├── 06-business-overview-revenue.png
-│   ├── 07-rfm-analysis-segment.png
-│   └── 08-rfm-analysis-country.png
+│   ├── 01-business-overview-customer.png
+│   ├── 02-business-overview-revenue.png
+│   ├── 03-rfm-analysis-segment.png
+│   └── 04-rfm-analysis-country.png
 │
 ├── .gitignore
 └── README.md
@@ -296,21 +289,6 @@ rfm-customer-segmentation-churn-analysis/
 
 ---
 
-## 🚀 How to Run
-
-**Requirements:** SQL Server with SSMS, Python 3 with `pandas` and `openpyxl`, Jupyter, Power BI Desktop.
-
-1. **Get the data.** Download `online_retail_II.xlsx` from the [UCI repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii) and place it in `data/raw/`.
-2. **SQL.** Create the database `EcommerceCustomerAnalytics`, import both sheets as `Year 2009-2010` and `Year 2010-2011`, then run [`sql/SQLQuery1.sql`](sql/SQLQuery1.sql). Export `dbo.RetailCleaned` to `data/processed/RetailCleaned.csv` **without a header row**.
-3. **Python.** Install dependencies and run all notebook cells:
-   ```bash
-   pip install pandas openpyxl jupyter
-   jupyter notebook python/IKEA_RFM_Segmentation.ipynb
-   ```
-   This creates `EcommerceDashboardData.xlsx`. Update the file paths in the notebook to match your folders.
-4. **Power BI.** Open `powerbi/IKEA_Customer_Analytics.pbix`, point the data source to `EcommerceDashboardData.xlsx` and refresh.
-
----
 
 ## 🔮 Future Improvements
 
