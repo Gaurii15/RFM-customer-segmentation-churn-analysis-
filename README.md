@@ -75,8 +75,6 @@ This project builds that view end to end:
 
 | Item | Detail |
 |---|---|
-| **Source** | [Online Retail II, UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii) (donated by Daqing Chen) |
-| **Licence** | CC BY 4.0 |
 | **Period** | 1 Dec 2009 to 9 Dec 2011 |
 | **Size** | 1,067,371 rows across two yearly sheets (`Year 2009-2010`, `Year 2010-2011`) |
 | **Columns** | `Invoice`, `StockCode`, `Description`, `Quantity`, `InvoiceDate`, `Price`, `Customer_ID`, `Country` |
